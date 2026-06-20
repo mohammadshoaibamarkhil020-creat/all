@@ -1,0 +1,10 @@
+body{
+  background:linear-gradient(90deg,rgb(176, 255, 255) , rgb(218, 240, 247));
+
+}
+button{
+  background-color: cadetblue;
+  font-size: 20px;
+  padding: 10px 15px; 
+  border-radius: 5px;
+}
